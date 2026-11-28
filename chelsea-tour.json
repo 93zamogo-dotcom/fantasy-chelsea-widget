@@ -2,15 +2,15 @@
   "tour": 34,
   "team": "Chelsea",
   "league": "Liga Surpresa",
-  "updated_at": 1795903089.073751,
-  "updated_at_iso": "2026-11-28T21:58:09Z",
+  "updated_at": 1795903704.683817,
+  "updated_at_iso": "2026-11-28T22:08:24Z",
   "source": "fantasy-prediction",
   "opponent": "QPR",
   "side": "home",
   "home": "Chelsea",
   "away": "QPR",
-  "score": "2:1",
-  "pending_diffs": 1,
+  "score": "2:2",
+  "pending_diffs": 0,
   "has_my_ticket": true,
   "has_opp_ticket": true,
   "matches": [
@@ -145,14 +145,14 @@
       "home": "SC Cambuur",
       "away": "Sparta Rotterdam",
       "time": "22:00",
-      "result": "?",
-      "score": null,
+      "result": "X",
+      "score": "2:2",
       "my": "1",
       "opp": "X",
       "diff": true,
       "active": true,
       "reserve": false,
-      "pending": true
+      "pending": false
     },
     {
       "i": 10,
@@ -273,14 +273,14 @@
       "home": "SC Cambuur",
       "away": "Sparta Rotterdam",
       "time": "22:00",
-      "result": "?",
-      "score": null,
+      "result": "X",
+      "score": "2:2",
       "my": "1",
       "opp": "X",
       "diff": true,
       "active": true,
       "reserve": false,
-      "pending": true
+      "pending": false
     }
   ]
 }
