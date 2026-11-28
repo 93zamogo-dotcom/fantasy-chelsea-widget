@@ -2,8 +2,8 @@
   "tour": 34,
   "team": "Chelsea",
   "league": "Liga Surpresa",
-  "updated_at": 1795894927.435355,
-  "updated_at_iso": "2026-11-28T19:42:07Z",
+  "updated_at": 1795896534.387521,
+  "updated_at_iso": "2026-11-28T20:08:54Z",
   "source": "fantasy-prediction",
   "opponent": "QPR",
   "side": "home",
@@ -75,14 +75,14 @@
       "home": "Angers SCO",
       "away": "RC Lens",
       "time": "18:15",
-      "result": "?",
-      "score": null,
+      "result": "2",
+      "score": "2:5",
       "my": "2",
       "opp": "2",
       "diff": false,
       "active": true,
       "reserve": false,
-      "pending": true
+      "pending": false
     },
     {
       "i": 5,
