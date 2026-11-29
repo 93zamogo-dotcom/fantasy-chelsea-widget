@@ -2,8 +2,8 @@
   "tour": 35,
   "team": "Chelsea",
   "league": "Liga Surpresa",
-  "updated_at": 1795965561.891221,
-  "updated_at_iso": "2026-11-29T15:19:21Z",
+  "updated_at": 1795965814.851183,
+  "updated_at_iso": "2026-11-29T15:23:34Z",
   "source": "fantasy-prediction",
   "opponent": "O'Higgins",
   "side": "away",
@@ -19,14 +19,14 @@
       "home": "Valencia",
       "away": "Osasuna",
       "time": "15:00",
-      "result": "?",
-      "score": null,
+      "result": "X",
+      "score": "1:1",
       "my": "1",
       "opp": "1",
       "diff": false,
       "active": true,
       "reserve": false,
-      "pending": true
+      "pending": false
     },
     {
       "i": 1,
