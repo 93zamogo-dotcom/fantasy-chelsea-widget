@@ -2,15 +2,15 @@
   "tour": 35,
   "team": "Chelsea",
   "league": "Liga Surpresa",
-  "updated_at": 1795983815.585907,
-  "updated_at_iso": "2026-11-29T20:23:35Z",
+  "updated_at": 1795986603.183349,
+  "updated_at_iso": "2026-11-29T21:10:03Z",
   "source": "fantasy-prediction",
   "opponent": "O'Higgins",
   "side": "away",
   "home": "O'Higgins",
   "away": "Chelsea",
-  "score": "0:1",
-  "pending_diffs": 1,
+  "score": "1:1",
+  "pending_diffs": 0,
   "has_my_ticket": true,
   "has_opp_ticket": true,
   "matches": [
@@ -103,28 +103,28 @@
       "home": "Celta Vigo",
       "away": "Villarreal",
       "time": "19:30",
-      "result": "?",
-      "score": null,
+      "result": "2",
+      "score": "1:2",
       "my": "2",
       "opp": "1",
       "diff": true,
       "active": true,
       "reserve": false,
-      "pending": true
+      "pending": false
     },
     {
       "i": 7,
       "home": "Borussia Dortmund",
       "away": "Bayer 04 Leverkusen",
       "time": "20:30",
-      "result": "?",
-      "score": null,
+      "result": "2",
+      "score": "1:2",
       "my": "1",
       "opp": "1",
       "diff": false,
       "active": true,
       "reserve": false,
-      "pending": true
+      "pending": false
     },
     {
       "i": 8,
@@ -245,14 +245,14 @@
       "home": "Celta Vigo",
       "away": "Villarreal",
       "time": "19:30",
-      "result": "?",
-      "score": null,
+      "result": "2",
+      "score": "1:2",
       "my": "2",
       "opp": "1",
       "diff": true,
       "active": true,
       "reserve": false,
-      "pending": true
+      "pending": false
     }
   ]
 }
