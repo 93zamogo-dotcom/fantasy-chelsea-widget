@@ -2,8 +2,8 @@
   "tour": 36,
   "team": "Chelsea",
   "league": "Liga Surpresa",
-  "updated_at": 1796250501.511563,
-  "updated_at_iso": "2026-12-02T22:28:21Z",
+  "updated_at": 1796253835.403016,
+  "updated_at_iso": "2026-12-02T23:23:55Z",
   "source": "fantasy-prediction",
   "opponent": "Metaloglobus",
   "side": "home",
@@ -145,14 +145,14 @@
       "home": "FC Barcelona",
       "away": "Atlético Madrid",
       "time": "22:30",
-      "result": "?",
-      "score": null,
+      "result": "1",
+      "score": "2:1",
       "my": "1",
       "opp": "1",
       "diff": false,
       "active": true,
       "reserve": false,
-      "pending": true
+      "pending": false
     },
     {
       "i": 10,
