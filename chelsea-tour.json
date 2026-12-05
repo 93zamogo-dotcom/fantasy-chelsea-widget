@@ -2,8 +2,8 @@
   "tour": 37,
   "team": "Chelsea",
   "league": "Liga Surpresa",
-  "updated_at": 1796500549.756626,
-  "updated_at_iso": "2026-12-05T19:55:49Z",
+  "updated_at": 1796501523.470699,
+  "updated_at_iso": "2026-12-05T20:12:03Z",
   "source": "fantasy-prediction",
   "opponent": "Morecambe",
   "side": "away",
@@ -117,14 +117,14 @@
       "home": "Sparta Rotterdam",
       "away": "NEC Nijmegen",
       "time": "19:45",
-      "result": "?",
-      "score": null,
+      "result": "2",
+      "score": "0:3",
       "my": "1",
       "opp": "1",
       "diff": false,
       "active": true,
       "reserve": false,
-      "pending": true
+      "pending": false
     },
     {
       "i": 8,
